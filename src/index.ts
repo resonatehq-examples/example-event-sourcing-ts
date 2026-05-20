@@ -70,3 +70,5 @@ if (crashMode) {
     "\nThe projection is consistent — no event was applied twice.",
   );
 }
+
+resonate.stop();
